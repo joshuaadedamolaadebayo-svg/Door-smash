@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Door Smash - Professional Door Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Door Smash</h1>
+        <p>Your solution for damaged and broken doors.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#request">Request Service</a></li>
+            <li><a href="#about">About Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="services">
+            <h2>Our Services</h2>
+            <p>We offer a range of services from minor repairs to full replacements.</p>
+            <ul>
+                <li>Door Repair</li>
+                <li>Door Replacement</li>
+                <li>Hinge and Lock Repair</li>
+                <li>Frame Restoration</li>
+            </ul>
+        </section>
+
+        <section id="request">
+            <h2>Request a Service</h2>
+            <form id="service-request-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="address">Address:</label>
+                <input type="text" id="address" name="address" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="service-type">Service Needed:</label>
+                <select id="service-type" name="service-type" required>
+                    <option value="">--Select a Service--</option>
+                    <option value="repair">Repair</option>
+                    <option value="replacement">Replacement</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <button type="submit">Submit Request</button>
+            </form>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>We are a team of experienced professionals dedicated to fixing all your door problems.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Door Smash. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
